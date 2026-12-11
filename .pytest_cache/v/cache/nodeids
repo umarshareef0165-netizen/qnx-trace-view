@@ -1,0 +1,23 @@
+[
+  "tests/test_cli.py::TestCli::test_missing_file_exits_two",
+  "tests/test_cli.py::TestCli::test_slog2_sample_exits_zero_and_reports",
+  "tests/test_cli.py::TestCli::test_trace_sample_exits_zero",
+  "tests/test_cli.py::TestCli::test_unparseable_file_exits_two",
+  "tests/test_parser.py::TestParseFileErrors::test_bad_line_reports_line_number",
+  "tests/test_parser.py::TestParseFileErrors::test_unknown_format",
+  "tests/test_parser.py::TestSlog2Line::test_bad_line_raises",
+  "tests/test_parser.py::TestSlog2Line::test_sample_file_parses",
+  "tests/test_parser.py::TestSlog2Line::test_severity_names",
+  "tests/test_parser.py::TestSlog2Line::test_valid_line_fields",
+  "tests/test_parser.py::TestTraceLine::test_bad_json_raises",
+  "tests/test_parser.py::TestTraceLine::test_missing_key_raises",
+  "tests/test_parser.py::TestTraceLine::test_sample_file_parses",
+  "tests/test_parser.py::TestTraceLine::test_valid_line_fields",
+  "tests/test_report.py::TestRenderReport::test_report_contains_key_sections",
+  "tests/test_report.py::TestSummarize::test_empty_summary",
+  "tests/test_report.py::TestSummarize::test_slog2_summary",
+  "tests/test_report.py::TestSummarize::test_trace_summary",
+  "tests/test_report.py::TestTimeline::test_no_timestamps",
+  "tests/test_report.py::TestTimeline::test_slog2_timeline_has_buckets",
+  "tests/test_report.py::TestTimeline::test_trace_timeline_uses_relative_seconds"
+]
