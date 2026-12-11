@@ -1,0 +1,20 @@
+# Sample trace events as JSON Lines — the tool's normalized form of
+# `traceparser` output from a QNX 8.0 target.
+# NOTE: realistic example for development/testing, NOT captured from a live
+# QNX system. Capture a real trace on the target with:
+#   tracelogger -s 5 -f /tmp/trace.kev ; traceparser /tmp/trace.kev
+# Fields: ts_ns (nanoseconds since boot), class, event, pid, tid, data.
+{"ts_ns": 1000000000, "class": "KERNEL", "event": "THCREATE", "pid": 4, "tid": 1, "data": {"thread": "control-loop", "prio": 21}}
+{"ts_ns": 1000500000, "class": "KERNEL", "event": "THRUNNING", "pid": 301, "tid": 1, "data": {"cpu": 0}}
+{"ts_ns": 1001500000, "class": "KERNEL", "event": "THREADY", "pid": 201, "tid": 3, "data": {"cpu": 1}}
+{"ts_ns": 1002000000, "class": "INTERRUPT", "event": "INTENTRY", "pid": 0, "tid": 0, "data": {"irq": 42, "handler": "lidar0"}}
+{"ts_ns": 1002100000, "class": "INTERRUPT", "event": "INTEXIT", "pid": 0, "tid": 0, "data": {"irq": 42, "duration_ns": 1800}}
+{"ts_ns": 1003000000, "class": "KERNEL", "event": "THRUNNING", "pid": 201, "tid": 3, "data": {"cpu": 1}}
+{"ts_ns": 1004500000, "class": "KERNEL", "event": "THRUNNING", "pid": 301, "tid": 1, "data": {"cpu": 0}}
+{"ts_ns": 1005000000, "class": "PROCESS", "event": "PROCCREATE", "pid": 401, "tid": 1, "data": {"name": "watchdog"}}
+{"ts_ns": 1006000000, "class": "KERNEL", "event": "THRUNNING", "pid": 401, "tid": 1, "data": {"cpu": 2}}
+{"ts_ns": 1007500000, "class": "KERNEL", "event": "THRUNNING", "pid": 301, "tid": 1, "data": {"cpu": 0}}
+{"ts_ns": 1009000000, "class": "KERNEL", "event": "THBLOCK", "pid": 201, "tid": 3, "data": {"state": "REPLY", "blocked_on": 301}}
+{"ts_ns": 1010000000, "class": "KERNEL", "event": "THRUNNING", "pid": 301, "tid": 1, "data": {"cpu": 0}}
+{"ts_ns": 1012000000, "class": "KERNEL", "event": "THRUNNING", "pid": 201, "tid": 3, "data": {"cpu": 1}}
+{"ts_ns": 1015000000, "class": "KERNEL", "event": "THRUNNING", "pid": 301, "tid": 1, "data": {"cpu": 0}}
