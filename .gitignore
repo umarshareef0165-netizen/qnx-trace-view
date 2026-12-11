@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Cross-compiled QNX binaries (build-qnx.sh output) — rebuilt, not shipped.
+build/
