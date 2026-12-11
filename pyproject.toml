@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnx-trace-view"
+version = "0.2.0"
+description = "Host tools for QNX 8.0: slog2/trace log analysis and static real-time analysis (qrtlint)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+
+[project.scripts]
+qnx-trace-view = "qnx_trace_view.cli:main"
+qrtlint = "qnx_trace_view.qrtlint:main"
+
+[tool.setuptools.packages.find]
+include = ["qnx_trace_view"]
