@@ -1,0 +1,35 @@
+# Sample slog2 log in the format produced by `slog2info` on a QNX 8.0 target.
+# NOTE: realistic example written in that format for development/testing —
+# NOT captured from a live QNX system. Capture a real one on the target with:
+#   slog2info -w /tmp/slog2-capture.log
+# Format: Mon DD HH:MM:SS.mmm  <severity 0-7>  <pid>  <tid>  <program>: <message>
+Nov 08 02:15:23.101  5  4  1  procnto: System page: cpu 4 x ARM Cortex-A72, 4096 MB RAM
+Nov 08 02:15:23.142  5  4  1  procnto: QNX Neutrino 8.0 (QNX SDP 8.0) starting
+Nov 08 02:15:23.201  5  7  1  slogger2: slog2 daemon started, buffer 64 KiB
+Nov 08 02:15:24.010  5  122  1  io-pkt: wm0: link up, 1000 Mbps full duplex
+Nov 08 02:15:24.310  5  131  1  devb-ahci: ahci0: SATA link up 6.0 Gbps, SSD 256 GB
+Nov 08 02:15:24.512  4  131  2  devb-ahci: ahci0: TRIM supported, enabling
+Nov 08 02:15:25.003  5  201  1  sensor-hub: registered 6 sensors (temp, imu, lidar)
+Nov 08 02:15:25.120  5  201  3  sensor-hub: lidar0 streaming at 10 Hz
+Nov 08 02:15:25.455  3  201  3  sensor-hub: imu0 sample jitter 2.1 ms exceeds 1.0 ms budget
+Nov 08 02:15:26.001  5  301  1  control-loop: cycle 1, period 1.000 ms, deadline met
+Nov 08 02:15:26.002  5  301  1  control-loop: cycle 2, period 1.002 ms, deadline met
+Nov 08 02:15:26.003  3  301  1  control-loop: cycle 3, period 1.180 ms, deadline missed by 0.180 ms
+Nov 08 02:15:26.004  5  301  1  control-loop: cycle 4, period 1.001 ms, deadline met
+Nov 08 02:15:27.210  5  122  2  io-pkt: wm0: 1284 packets rx, 0 dropped
+Nov 08 02:15:28.050  2  201  3  sensor-hub: lidar0 frame timeout after 100 ms, retrying
+Nov 08 02:15:28.051  5  201  3  sensor-hub: lidar0 recovered, 1 frame dropped
+Nov 08 02:15:29.300  5  301  1  control-loop: cycle 1200, period 1.000 ms, deadline met
+Nov 08 02:15:30.010  3  122  2  io-pkt: wm0: tx queue depth 48/64, consider raising
+Nov 08 02:15:31.500  5  401  1  watchdog: all 4 supervised processes responsive
+Nov 08 02:15:32.000  1  201  3  sensor-hub: imu0 bus fault, device not responding
+Nov 08 02:15:32.001  2  201  3  sensor-hub: imu0 fallback to last-good attitude estimate
+Nov 08 02:15:32.050  5  301  1  control-loop: cycle 2400, period 1.001 ms, deadline met
+Nov 08 02:15:33.100  5  201  3  sensor-hub: imu0 re-enumerated on i2c bus 1
+Nov 08 02:15:33.101  5  201  3  sensor-hub: imu0 back online, calibration valid
+Nov 08 02:15:34.000  5  401  1  watchdog: all 4 supervised processes responsive
+Nov 08 02:15:35.200  5  122  2  io-pkt: wm0: 4096 packets rx, 0 dropped
+Nov 08 02:15:36.400  4  301  1  control-loop: 2 deadline misses in last 3600 cycles (0.06%)
+Nov 08 02:15:37.000  5  201  1  sensor-hub: temp0 42.3 C, within envelope
+Nov 08 02:15:38.000  5  301  1  control-loop: cycle 4800, period 1.000 ms, deadline met
+Nov 08 02:15:40.000  5  401  1  watchdog: all 4 supervised processes responsive
